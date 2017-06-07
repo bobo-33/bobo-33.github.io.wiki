@@ -8,3 +8,5 @@ https://bobo-33.github.io/
 * 保存变化-----hexo g -d
 * 本地提交-----hexo s -g
 * 外网提交-----hexo d -g
+# hexo最初命令行中：hexo d -g*******************出现error---- bash: /dev/tty: No such device or address解决方法
+*  _config.yml中的repo改为repo: git@github.com:bobo-33/bobo-33.github.io.git
